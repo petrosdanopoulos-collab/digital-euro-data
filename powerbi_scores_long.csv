@@ -1,0 +1,561 @@
+country,country_name,iso3,period,dimension,score
+FI,Finland,FIN,2022-S1,D1 Instant (proxy),0.95
+LU,Luxembourg,LUX,2022-S1,D1 Instant (proxy),0.05
+HR,Croatia,HRV,2022-S1,D1 Instant (proxy),1.0
+NL,Netherlands,NLD,2022-S1,D1 Instant (proxy),0.75
+LV,Latvia,LVA,2022-S1,D1 Instant (proxy),0.9
+BE,Belgium,BEL,2022-S1,D1 Instant (proxy),0.7
+EE,Estonia,EST,2022-S1,D1 Instant (proxy),0.8
+LT,Lithuania,LTU,2022-S1,D1 Instant (proxy),0.2
+IE,Ireland,IRL,2022-S1,D1 Instant (proxy),0.25
+AT,Austria,AUT,2022-S1,D1 Instant (proxy),0.6
+IT,Italy,ITA,2022-S1,D1 Instant (proxy),0.45
+DE,Germany,DEU,2022-S1,D1 Instant (proxy),0.55
+SI,Slovenia,SVN,2022-S1,D1 Instant (proxy),0.65
+FR,France,FRA,2022-S1,D1 Instant (proxy),0.4
+SK,Slovakia,SVK,2022-S1,D1 Instant (proxy),0.85
+ES,Spain,ESP,2022-S1,D1 Instant (proxy),0.35
+CY,Cyprus,CYP,2022-S1,D1 Instant (proxy),0.3
+GR,Greece,GRC,2022-S1,D1 Instant (proxy),0.5
+PT,Portugal,PRT,2022-S1,D1 Instant (proxy),0.1
+MT,Malta,MLT,2022-S1,D1 Instant (proxy),0.15
+FI,Finland,FIN,2022-S2,D1 Instant (proxy),0.95
+LU,Luxembourg,LUX,2022-S2,D1 Instant (proxy),0.05
+HR,Croatia,HRV,2022-S2,D1 Instant (proxy),1.0
+NL,Netherlands,NLD,2022-S2,D1 Instant (proxy),0.75
+EE,Estonia,EST,2022-S2,D1 Instant (proxy),0.9
+IE,Ireland,IRL,2022-S2,D1 Instant (proxy),0.35
+BE,Belgium,BEL,2022-S2,D1 Instant (proxy),0.7
+LT,Lithuania,LTU,2022-S2,D1 Instant (proxy),0.45
+LV,Latvia,LVA,2022-S2,D1 Instant (proxy),0.8
+AT,Austria,AUT,2022-S2,D1 Instant (proxy),0.6
+IT,Italy,ITA,2022-S2,D1 Instant (proxy),0.3
+DE,Germany,DEU,2022-S2,D1 Instant (proxy),0.55
+SI,Slovenia,SVN,2022-S2,D1 Instant (proxy),0.65
+FR,France,FRA,2022-S2,D1 Instant (proxy),0.4
+SK,Slovakia,SVK,2022-S2,D1 Instant (proxy),0.85
+CY,Cyprus,CYP,2022-S2,D1 Instant (proxy),0.2
+ES,Spain,ESP,2022-S2,D1 Instant (proxy),0.25
+PT,Portugal,PRT,2022-S2,D1 Instant (proxy),0.15
+GR,Greece,GRC,2022-S2,D1 Instant (proxy),0.5
+MT,Malta,MLT,2022-S2,D1 Instant (proxy),0.1
+FI,Finland,FIN,2023-S1,D1 Instant (proxy),0.95
+LU,Luxembourg,LUX,2023-S1,D1 Instant (proxy),0.05
+LV,Latvia,LVA,2023-S1,D1 Instant (proxy),1.0
+NL,Netherlands,NLD,2023-S1,D1 Instant (proxy),0.75
+EE,Estonia,EST,2023-S1,D1 Instant (proxy),0.9
+HR,Croatia,HRV,2023-S1,D1 Instant (proxy),0.85
+IE,Ireland,IRL,2023-S1,D1 Instant (proxy),0.4
+BE,Belgium,BEL,2023-S1,D1 Instant (proxy),0.7
+LT,Lithuania,LTU,2023-S1,D1 Instant (proxy),0.45
+AT,Austria,AUT,2023-S1,D1 Instant (proxy),0.6
+DE,Germany,DEU,2023-S1,D1 Instant (proxy),0.55
+IT,Italy,ITA,2023-S1,D1 Instant (proxy),0.3
+SI,Slovenia,SVN,2023-S1,D1 Instant (proxy),0.65
+FR,France,FRA,2023-S1,D1 Instant (proxy),0.35
+MT,Malta,MLT,2023-S1,D1 Instant (proxy),0.1
+SK,Slovakia,SVK,2023-S1,D1 Instant (proxy),0.8
+ES,Spain,ESP,2023-S1,D1 Instant (proxy),0.25
+CY,Cyprus,CYP,2023-S1,D1 Instant (proxy),0.2
+GR,Greece,GRC,2023-S1,D1 Instant (proxy),0.5
+PT,Portugal,PRT,2023-S1,D1 Instant (proxy),0.15
+LV,Latvia,LVA,2023-S2,D1 Instant (proxy),1.0
+EE,Estonia,EST,2023-S2,D1 Instant (proxy),0.95
+FI,Finland,FIN,2023-S2,D1 Instant (proxy),0.9
+LU,Luxembourg,LUX,2023-S2,D1 Instant (proxy),0.05
+NL,Netherlands,NLD,2023-S2,D1 Instant (proxy),0.8
+IE,Ireland,IRL,2023-S2,D1 Instant (proxy),0.4
+HR,Croatia,HRV,2023-S2,D1 Instant (proxy),0.85
+BE,Belgium,BEL,2023-S2,D1 Instant (proxy),0.7
+LT,Lithuania,LTU,2023-S2,D1 Instant (proxy),0.45
+AT,Austria,AUT,2023-S2,D1 Instant (proxy),0.6
+DE,Germany,DEU,2023-S2,D1 Instant (proxy),0.55
+IT,Italy,ITA,2023-S2,D1 Instant (proxy),0.25
+SI,Slovenia,SVN,2023-S2,D1 Instant (proxy),0.65
+FR,France,FRA,2023-S2,D1 Instant (proxy),0.35
+MT,Malta,MLT,2023-S2,D1 Instant (proxy),0.1
+ES,Spain,ESP,2023-S2,D1 Instant (proxy),0.3
+SK,Slovakia,SVK,2023-S2,D1 Instant (proxy),0.75
+CY,Cyprus,CYP,2023-S2,D1 Instant (proxy),0.2
+GR,Greece,GRC,2023-S2,D1 Instant (proxy),0.5
+PT,Portugal,PRT,2023-S2,D1 Instant (proxy),0.15
+LV,Latvia,LVA,2024-S1,D1 Instant (proxy),1.0
+EE,Estonia,EST,2024-S1,D1 Instant (proxy),0.95
+FI,Finland,FIN,2024-S1,D1 Instant (proxy),0.9
+LU,Luxembourg,LUX,2024-S1,D1 Instant (proxy),0.05
+NL,Netherlands,NLD,2024-S1,D1 Instant (proxy),0.8
+HR,Croatia,HRV,2024-S1,D1 Instant (proxy),0.85
+IE,Ireland,IRL,2024-S1,D1 Instant (proxy),0.4
+BE,Belgium,BEL,2024-S1,D1 Instant (proxy),0.7
+LT,Lithuania,LTU,2024-S1,D1 Instant (proxy),0.5
+AT,Austria,AUT,2024-S1,D1 Instant (proxy),0.6
+DE,Germany,DEU,2024-S1,D1 Instant (proxy),0.55
+IT,Italy,ITA,2024-S1,D1 Instant (proxy),0.2
+MT,Malta,MLT,2024-S1,D1 Instant (proxy),0.1
+SI,Slovenia,SVN,2024-S1,D1 Instant (proxy),0.65
+FR,France,FRA,2024-S1,D1 Instant (proxy),0.35
+SK,Slovakia,SVK,2024-S1,D1 Instant (proxy),0.75
+ES,Spain,ESP,2024-S1,D1 Instant (proxy),0.3
+CY,Cyprus,CYP,2024-S1,D1 Instant (proxy),0.25
+PT,Portugal,PRT,2024-S1,D1 Instant (proxy),0.15
+GR,Greece,GRC,2024-S1,D1 Instant (proxy),0.45
+LV,Latvia,LVA,2024-S2,D1 Instant (proxy),1.0
+EE,Estonia,EST,2024-S2,D1 Instant (proxy),0.95
+LU,Luxembourg,LUX,2024-S2,D1 Instant (proxy),0.05
+NL,Netherlands,NLD,2024-S2,D1 Instant (proxy),0.85
+IE,Ireland,IRL,2024-S2,D1 Instant (proxy),0.4
+HR,Croatia,HRV,2024-S2,D1 Instant (proxy),0.8
+BE,Belgium,BEL,2024-S2,D1 Instant (proxy),0.75
+FI,Finland,FIN,2024-S2,D1 Instant (proxy),0.9
+LT,Lithuania,LTU,2024-S2,D1 Instant (proxy),0.5
+DE,Germany,DEU,2024-S2,D1 Instant (proxy),0.55
+AT,Austria,AUT,2024-S2,D1 Instant (proxy),0.6
+IT,Italy,ITA,2024-S2,D1 Instant (proxy),0.2
+MT,Malta,MLT,2024-S2,D1 Instant (proxy),0.1
+SI,Slovenia,SVN,2024-S2,D1 Instant (proxy),0.65
+FR,France,FRA,2024-S2,D1 Instant (proxy),0.35
+ES,Spain,ESP,2024-S2,D1 Instant (proxy),0.3
+CY,Cyprus,CYP,2024-S2,D1 Instant (proxy),0.25
+SK,Slovakia,SVK,2024-S2,D1 Instant (proxy),0.7
+PT,Portugal,PRT,2024-S2,D1 Instant (proxy),0.15
+GR,Greece,GRC,2024-S2,D1 Instant (proxy),0.45
+LV,Latvia,LVA,2025-S1,D1 Instant (proxy),1.0
+EE,Estonia,EST,2025-S1,D1 Instant (proxy),0.95
+NL,Netherlands,NLD,2025-S1,D1 Instant (proxy),0.9
+LU,Luxembourg,LUX,2025-S1,D1 Instant (proxy),0.05
+BE,Belgium,BEL,2025-S1,D1 Instant (proxy),0.8
+IE,Ireland,IRL,2025-S1,D1 Instant (proxy),0.4
+HR,Croatia,HRV,2025-S1,D1 Instant (proxy),0.75
+FI,Finland,FIN,2025-S1,D1 Instant (proxy),0.85
+LT,Lithuania,LTU,2025-S1,D1 Instant (proxy),0.5
+MT,Malta,MLT,2025-S1,D1 Instant (proxy),0.1
+DE,Germany,DEU,2025-S1,D1 Instant (proxy),0.55
+AT,Austria,AUT,2025-S1,D1 Instant (proxy),0.6
+IT,Italy,ITA,2025-S1,D1 Instant (proxy),0.2
+FR,France,FRA,2025-S1,D1 Instant (proxy),0.35
+SI,Slovenia,SVN,2025-S1,D1 Instant (proxy),0.65
+ES,Spain,ESP,2025-S1,D1 Instant (proxy),0.3
+CY,Cyprus,CYP,2025-S1,D1 Instant (proxy),0.25
+GR,Greece,GRC,2025-S1,D1 Instant (proxy),0.45
+SK,Slovakia,SVK,2025-S1,D1 Instant (proxy),0.7
+PT,Portugal,PRT,2025-S1,D1 Instant (proxy),0.15
+FI,Finland,FIN,2022-S1,D2 Cashless,0.85
+LU,Luxembourg,LUX,2022-S1,D2 Cashless,1.0
+HR,Croatia,HRV,2022-S1,D2 Cashless,0.35
+NL,Netherlands,NLD,2022-S1,D2 Cashless,0.9
+LV,Latvia,LVA,2022-S1,D2 Cashless,0.6
+BE,Belgium,BEL,2022-S1,D2 Cashless,0.75
+EE,Estonia,EST,2022-S1,D2 Cashless,0.7
+LT,Lithuania,LTU,2022-S1,D2 Cashless,0.95
+IE,Ireland,IRL,2022-S1,D2 Cashless,0.8
+AT,Austria,AUT,2022-S1,D2 Cashless,0.5
+IT,Italy,ITA,2022-S1,D2 Cashless,0.05
+DE,Germany,DEU,2022-S1,D2 Cashless,0.55
+SI,Slovenia,SVN,2022-S1,D2 Cashless,0.3
+FR,France,FRA,2022-S1,D2 Cashless,0.65
+SK,Slovakia,SVK,2022-S1,D2 Cashless,0.25
+ES,Spain,ESP,2022-S1,D2 Cashless,0.4
+CY,Cyprus,CYP,2022-S1,D2 Cashless,0.2
+GR,Greece,GRC,2022-S1,D2 Cashless,0.15
+PT,Portugal,PRT,2022-S1,D2 Cashless,0.45
+MT,Malta,MLT,2022-S1,D2 Cashless,0.1
+FI,Finland,FIN,2022-S2,D2 Cashless,0.85
+LU,Luxembourg,LUX,2022-S2,D2 Cashless,1.0
+HR,Croatia,HRV,2022-S2,D2 Cashless,0.35
+NL,Netherlands,NLD,2022-S2,D2 Cashless,0.9
+EE,Estonia,EST,2022-S2,D2 Cashless,0.7
+IE,Ireland,IRL,2022-S2,D2 Cashless,0.8
+BE,Belgium,BEL,2022-S2,D2 Cashless,0.75
+LT,Lithuania,LTU,2022-S2,D2 Cashless,0.95
+LV,Latvia,LVA,2022-S2,D2 Cashless,0.6
+AT,Austria,AUT,2022-S2,D2 Cashless,0.5
+IT,Italy,ITA,2022-S2,D2 Cashless,0.05
+DE,Germany,DEU,2022-S2,D2 Cashless,0.55
+SI,Slovenia,SVN,2022-S2,D2 Cashless,0.25
+FR,France,FRA,2022-S2,D2 Cashless,0.65
+SK,Slovakia,SVK,2022-S2,D2 Cashless,0.2
+CY,Cyprus,CYP,2022-S2,D2 Cashless,0.3
+ES,Spain,ESP,2022-S2,D2 Cashless,0.4
+PT,Portugal,PRT,2022-S2,D2 Cashless,0.45
+GR,Greece,GRC,2022-S2,D2 Cashless,0.15
+MT,Malta,MLT,2022-S2,D2 Cashless,0.1
+FI,Finland,FIN,2023-S1,D2 Cashless,0.8
+LU,Luxembourg,LUX,2023-S1,D2 Cashless,1.0
+LV,Latvia,LVA,2023-S1,D2 Cashless,0.6
+NL,Netherlands,NLD,2023-S1,D2 Cashless,0.9
+EE,Estonia,EST,2023-S1,D2 Cashless,0.7
+HR,Croatia,HRV,2023-S1,D2 Cashless,0.3
+IE,Ireland,IRL,2023-S1,D2 Cashless,0.85
+BE,Belgium,BEL,2023-S1,D2 Cashless,0.75
+LT,Lithuania,LTU,2023-S1,D2 Cashless,0.95
+AT,Austria,AUT,2023-S1,D2 Cashless,0.5
+DE,Germany,DEU,2023-S1,D2 Cashless,0.55
+IT,Italy,ITA,2023-S1,D2 Cashless,0.05
+SI,Slovenia,SVN,2023-S1,D2 Cashless,0.2
+FR,France,FRA,2023-S1,D2 Cashless,0.65
+MT,Malta,MLT,2023-S1,D2 Cashless,0.45
+SK,Slovakia,SVK,2023-S1,D2 Cashless,0.15
+ES,Spain,ESP,2023-S1,D2 Cashless,0.4
+CY,Cyprus,CYP,2023-S1,D2 Cashless,0.25
+GR,Greece,GRC,2023-S1,D2 Cashless,0.1
+PT,Portugal,PRT,2023-S1,D2 Cashless,0.35
+LV,Latvia,LVA,2023-S2,D2 Cashless,0.6
+EE,Estonia,EST,2023-S2,D2 Cashless,0.7
+FI,Finland,FIN,2023-S2,D2 Cashless,0.8
+LU,Luxembourg,LUX,2023-S2,D2 Cashless,1.0
+NL,Netherlands,NLD,2023-S2,D2 Cashless,0.85
+IE,Ireland,IRL,2023-S2,D2 Cashless,0.9
+HR,Croatia,HRV,2023-S2,D2 Cashless,0.25
+BE,Belgium,BEL,2023-S2,D2 Cashless,0.75
+LT,Lithuania,LTU,2023-S2,D2 Cashless,0.95
+AT,Austria,AUT,2023-S2,D2 Cashless,0.45
+DE,Germany,DEU,2023-S2,D2 Cashless,0.55
+IT,Italy,ITA,2023-S2,D2 Cashless,0.05
+SI,Slovenia,SVN,2023-S2,D2 Cashless,0.2
+FR,France,FRA,2023-S2,D2 Cashless,0.65
+MT,Malta,MLT,2023-S2,D2 Cashless,0.5
+ES,Spain,ESP,2023-S2,D2 Cashless,0.4
+SK,Slovakia,SVK,2023-S2,D2 Cashless,0.15
+CY,Cyprus,CYP,2023-S2,D2 Cashless,0.3
+GR,Greece,GRC,2023-S2,D2 Cashless,0.1
+PT,Portugal,PRT,2023-S2,D2 Cashless,0.35
+LV,Latvia,LVA,2024-S1,D2 Cashless,0.6
+EE,Estonia,EST,2024-S1,D2 Cashless,0.7
+FI,Finland,FIN,2024-S1,D2 Cashless,0.8
+LU,Luxembourg,LUX,2024-S1,D2 Cashless,1.0
+NL,Netherlands,NLD,2024-S1,D2 Cashless,0.85
+HR,Croatia,HRV,2024-S1,D2 Cashless,0.3
+IE,Ireland,IRL,2024-S1,D2 Cashless,0.9
+BE,Belgium,BEL,2024-S1,D2 Cashless,0.75
+LT,Lithuania,LTU,2024-S1,D2 Cashless,0.95
+AT,Austria,AUT,2024-S1,D2 Cashless,0.4
+DE,Germany,DEU,2024-S1,D2 Cashless,0.45
+IT,Italy,ITA,2024-S1,D2 Cashless,0.05
+MT,Malta,MLT,2024-S1,D2 Cashless,0.55
+SI,Slovenia,SVN,2024-S1,D2 Cashless,0.15
+FR,France,FRA,2024-S1,D2 Cashless,0.65
+SK,Slovakia,SVK,2024-S1,D2 Cashless,0.2
+ES,Spain,ESP,2024-S1,D2 Cashless,0.35
+CY,Cyprus,CYP,2024-S1,D2 Cashless,0.25
+PT,Portugal,PRT,2024-S1,D2 Cashless,0.5
+GR,Greece,GRC,2024-S1,D2 Cashless,0.1
+LV,Latvia,LVA,2024-S2,D2 Cashless,0.6
+EE,Estonia,EST,2024-S2,D2 Cashless,0.7
+LU,Luxembourg,LUX,2024-S2,D2 Cashless,1.0
+NL,Netherlands,NLD,2024-S2,D2 Cashless,0.85
+IE,Ireland,IRL,2024-S2,D2 Cashless,0.9
+HR,Croatia,HRV,2024-S2,D2 Cashless,0.3
+BE,Belgium,BEL,2024-S2,D2 Cashless,0.75
+FI,Finland,FIN,2024-S2,D2 Cashless,0.8
+LT,Lithuania,LTU,2024-S2,D2 Cashless,0.95
+DE,Germany,DEU,2024-S2,D2 Cashless,0.45
+AT,Austria,AUT,2024-S2,D2 Cashless,0.4
+IT,Italy,ITA,2024-S2,D2 Cashless,0.05
+MT,Malta,MLT,2024-S2,D2 Cashless,0.55
+SI,Slovenia,SVN,2024-S2,D2 Cashless,0.1
+FR,France,FRA,2024-S2,D2 Cashless,0.65
+ES,Spain,ESP,2024-S2,D2 Cashless,0.35
+CY,Cyprus,CYP,2024-S2,D2 Cashless,0.25
+SK,Slovakia,SVK,2024-S2,D2 Cashless,0.2
+PT,Portugal,PRT,2024-S2,D2 Cashless,0.5
+GR,Greece,GRC,2024-S2,D2 Cashless,0.15
+LV,Latvia,LVA,2025-S1,D2 Cashless,0.65
+EE,Estonia,EST,2025-S1,D2 Cashless,0.7
+NL,Netherlands,NLD,2025-S1,D2 Cashless,0.85
+LU,Luxembourg,LUX,2025-S1,D2 Cashless,1.0
+BE,Belgium,BEL,2025-S1,D2 Cashless,0.75
+IE,Ireland,IRL,2025-S1,D2 Cashless,0.9
+HR,Croatia,HRV,2025-S1,D2 Cashless,0.3
+FI,Finland,FIN,2025-S1,D2 Cashless,0.8
+LT,Lithuania,LTU,2025-S1,D2 Cashless,0.95
+MT,Malta,MLT,2025-S1,D2 Cashless,0.55
+DE,Germany,DEU,2025-S1,D2 Cashless,0.5
+AT,Austria,AUT,2025-S1,D2 Cashless,0.45
+IT,Italy,ITA,2025-S1,D2 Cashless,0.05
+FR,France,FRA,2025-S1,D2 Cashless,0.6
+SI,Slovenia,SVN,2025-S1,D2 Cashless,0.1
+ES,Spain,ESP,2025-S1,D2 Cashless,0.4
+CY,Cyprus,CYP,2025-S1,D2 Cashless,0.25
+GR,Greece,GRC,2025-S1,D2 Cashless,0.15
+SK,Slovakia,SVK,2025-S1,D2 Cashless,0.2
+PT,Portugal,PRT,2025-S1,D2 Cashless,0.35
+FI,Finland,FIN,2022-S1,D3 Diversity,
+LU,Luxembourg,LUX,2022-S1,D3 Diversity,1.0
+HR,Croatia,HRV,2022-S1,D3 Diversity,0.6470588235294118
+NL,Netherlands,NLD,2022-S1,D3 Diversity,0.17647058823529413
+LV,Latvia,LVA,2022-S1,D3 Diversity,0.5294117647058824
+BE,Belgium,BEL,2022-S1,D3 Diversity,0.4117647058823529
+EE,Estonia,EST,2022-S1,D3 Diversity,
+LT,Lithuania,LTU,2022-S1,D3 Diversity,0.9411764705882353
+IE,Ireland,IRL,2022-S1,D3 Diversity,0.8235294117647058
+AT,Austria,AUT,2022-S1,D3 Diversity,0.23529411764705882
+IT,Italy,ITA,2022-S1,D3 Diversity,0.8823529411764706
+DE,Germany,DEU,2022-S1,D3 Diversity,0.058823529411764705
+SI,Slovenia,SVN,2022-S1,D3 Diversity,0.35294117647058826
+FR,France,FRA,2022-S1,D3 Diversity,0.29411764705882354
+SK,Slovakia,SVK,2022-S1,D3 Diversity,0.11764705882352941
+ES,Spain,ESP,2022-S1,D3 Diversity,0.47058823529411764
+CY,Cyprus,CYP,2022-S1,D3 Diversity,0.7647058823529411
+GR,Greece,GRC,2022-S1,D3 Diversity,0.5882352941176471
+PT,Portugal,PRT,2022-S1,D3 Diversity,0.7058823529411765
+MT,Malta,MLT,2022-S1,D3 Diversity,
+FI,Finland,FIN,2022-S2,D3 Diversity,
+LU,Luxembourg,LUX,2022-S2,D3 Diversity,1.0
+HR,Croatia,HRV,2022-S2,D3 Diversity,0.6470588235294118
+NL,Netherlands,NLD,2022-S2,D3 Diversity,0.17647058823529413
+EE,Estonia,EST,2022-S2,D3 Diversity,
+IE,Ireland,IRL,2022-S2,D3 Diversity,0.8823529411764706
+BE,Belgium,BEL,2022-S2,D3 Diversity,0.35294117647058826
+LT,Lithuania,LTU,2022-S2,D3 Diversity,0.8235294117647058
+LV,Latvia,LVA,2022-S2,D3 Diversity,0.5882352941176471
+AT,Austria,AUT,2022-S2,D3 Diversity,0.23529411764705882
+IT,Italy,ITA,2022-S2,D3 Diversity,0.9411764705882353
+DE,Germany,DEU,2022-S2,D3 Diversity,0.058823529411764705
+SI,Slovenia,SVN,2022-S2,D3 Diversity,0.4117647058823529
+FR,France,FRA,2022-S2,D3 Diversity,0.29411764705882354
+SK,Slovakia,SVK,2022-S2,D3 Diversity,0.11764705882352941
+CY,Cyprus,CYP,2022-S2,D3 Diversity,0.7647058823529411
+ES,Spain,ESP,2022-S2,D3 Diversity,0.47058823529411764
+PT,Portugal,PRT,2022-S2,D3 Diversity,0.7058823529411765
+GR,Greece,GRC,2022-S2,D3 Diversity,0.5294117647058824
+MT,Malta,MLT,2022-S2,D3 Diversity,
+FI,Finland,FIN,2023-S1,D3 Diversity,
+LU,Luxembourg,LUX,2023-S1,D3 Diversity,1.0
+LV,Latvia,LVA,2023-S1,D3 Diversity,0.5882352941176471
+NL,Netherlands,NLD,2023-S1,D3 Diversity,0.17647058823529413
+EE,Estonia,EST,2023-S1,D3 Diversity,
+HR,Croatia,HRV,2023-S1,D3 Diversity,0.7647058823529411
+IE,Ireland,IRL,2023-S1,D3 Diversity,0.8823529411764706
+BE,Belgium,BEL,2023-S1,D3 Diversity,0.35294117647058826
+LT,Lithuania,LTU,2023-S1,D3 Diversity,0.8235294117647058
+AT,Austria,AUT,2023-S1,D3 Diversity,0.23529411764705882
+DE,Germany,DEU,2023-S1,D3 Diversity,0.058823529411764705
+IT,Italy,ITA,2023-S1,D3 Diversity,0.9411764705882353
+SI,Slovenia,SVN,2023-S1,D3 Diversity,0.4117647058823529
+FR,France,FRA,2023-S1,D3 Diversity,0.29411764705882354
+MT,Malta,MLT,2023-S1,D3 Diversity,
+SK,Slovakia,SVK,2023-S1,D3 Diversity,0.11764705882352941
+ES,Spain,ESP,2023-S1,D3 Diversity,0.47058823529411764
+CY,Cyprus,CYP,2023-S1,D3 Diversity,0.7058823529411765
+GR,Greece,GRC,2023-S1,D3 Diversity,0.5294117647058824
+PT,Portugal,PRT,2023-S1,D3 Diversity,0.6470588235294118
+LV,Latvia,LVA,2023-S2,D3 Diversity,0.6470588235294118
+EE,Estonia,EST,2023-S2,D3 Diversity,
+FI,Finland,FIN,2023-S2,D3 Diversity,
+LU,Luxembourg,LUX,2023-S2,D3 Diversity,1.0
+NL,Netherlands,NLD,2023-S2,D3 Diversity,0.17647058823529413
+IE,Ireland,IRL,2023-S2,D3 Diversity,0.8823529411764706
+HR,Croatia,HRV,2023-S2,D3 Diversity,0.8235294117647058
+BE,Belgium,BEL,2023-S2,D3 Diversity,0.35294117647058826
+LT,Lithuania,LTU,2023-S2,D3 Diversity,0.7647058823529411
+AT,Austria,AUT,2023-S2,D3 Diversity,0.23529411764705882
+DE,Germany,DEU,2023-S2,D3 Diversity,0.058823529411764705
+IT,Italy,ITA,2023-S2,D3 Diversity,0.9411764705882353
+SI,Slovenia,SVN,2023-S2,D3 Diversity,0.4117647058823529
+FR,France,FRA,2023-S2,D3 Diversity,0.29411764705882354
+MT,Malta,MLT,2023-S2,D3 Diversity,
+ES,Spain,ESP,2023-S2,D3 Diversity,0.47058823529411764
+SK,Slovakia,SVK,2023-S2,D3 Diversity,0.11764705882352941
+CY,Cyprus,CYP,2023-S2,D3 Diversity,0.7058823529411765
+GR,Greece,GRC,2023-S2,D3 Diversity,0.5294117647058824
+PT,Portugal,PRT,2023-S2,D3 Diversity,0.5882352941176471
+LV,Latvia,LVA,2024-S1,D3 Diversity,0.6470588235294118
+EE,Estonia,EST,2024-S1,D3 Diversity,
+FI,Finland,FIN,2024-S1,D3 Diversity,
+LU,Luxembourg,LUX,2024-S1,D3 Diversity,1.0
+NL,Netherlands,NLD,2024-S1,D3 Diversity,0.17647058823529413
+HR,Croatia,HRV,2024-S1,D3 Diversity,0.8235294117647058
+IE,Ireland,IRL,2024-S1,D3 Diversity,0.8823529411764706
+BE,Belgium,BEL,2024-S1,D3 Diversity,0.35294117647058826
+LT,Lithuania,LTU,2024-S1,D3 Diversity,0.7058823529411765
+AT,Austria,AUT,2024-S1,D3 Diversity,0.23529411764705882
+DE,Germany,DEU,2024-S1,D3 Diversity,0.058823529411764705
+IT,Italy,ITA,2024-S1,D3 Diversity,0.9411764705882353
+MT,Malta,MLT,2024-S1,D3 Diversity,
+SI,Slovenia,SVN,2024-S1,D3 Diversity,0.4117647058823529
+FR,France,FRA,2024-S1,D3 Diversity,0.29411764705882354
+SK,Slovakia,SVK,2024-S1,D3 Diversity,0.11764705882352941
+ES,Spain,ESP,2024-S1,D3 Diversity,0.5294117647058824
+CY,Cyprus,CYP,2024-S1,D3 Diversity,0.7647058823529411
+PT,Portugal,PRT,2024-S1,D3 Diversity,0.5882352941176471
+GR,Greece,GRC,2024-S1,D3 Diversity,0.47058823529411764
+LV,Latvia,LVA,2024-S2,D3 Diversity,0.6666666666666666
+EE,Estonia,EST,2024-S2,D3 Diversity,
+LU,Luxembourg,LUX,2024-S2,D3 Diversity,1.0
+NL,Netherlands,NLD,2024-S2,D3 Diversity,0.16666666666666666
+IE,Ireland,IRL,2024-S2,D3 Diversity,0.8888888888888888
+HR,Croatia,HRV,2024-S2,D3 Diversity,0.8333333333333334
+BE,Belgium,BEL,2024-S2,D3 Diversity,0.3888888888888889
+FI,Finland,FIN,2024-S2,D3 Diversity,0.3333333333333333
+LT,Lithuania,LTU,2024-S2,D3 Diversity,0.7222222222222222
+DE,Germany,DEU,2024-S2,D3 Diversity,0.1111111111111111
+AT,Austria,AUT,2024-S2,D3 Diversity,0.2222222222222222
+IT,Italy,ITA,2024-S2,D3 Diversity,0.9444444444444444
+MT,Malta,MLT,2024-S2,D3 Diversity,
+SI,Slovenia,SVN,2024-S2,D3 Diversity,0.4444444444444444
+FR,France,FRA,2024-S2,D3 Diversity,0.2777777777777778
+ES,Spain,ESP,2024-S2,D3 Diversity,0.5555555555555556
+CY,Cyprus,CYP,2024-S2,D3 Diversity,0.7777777777777778
+SK,Slovakia,SVK,2024-S2,D3 Diversity,0.05555555555555555
+PT,Portugal,PRT,2024-S2,D3 Diversity,0.6111111111111112
+GR,Greece,GRC,2024-S2,D3 Diversity,0.5
+LV,Latvia,LVA,2025-S1,D3 Diversity,0.6842105263157895
+EE,Estonia,EST,2025-S1,D3 Diversity,
+NL,Netherlands,NLD,2025-S1,D3 Diversity,0.21052631578947367
+LU,Luxembourg,LUX,2025-S1,D3 Diversity,1.0
+BE,Belgium,BEL,2025-S1,D3 Diversity,0.42105263157894735
+IE,Ireland,IRL,2025-S1,D3 Diversity,0.8421052631578947
+HR,Croatia,HRV,2025-S1,D3 Diversity,0.7894736842105263
+FI,Finland,FIN,2025-S1,D3 Diversity,0.2631578947368421
+LT,Lithuania,LTU,2025-S1,D3 Diversity,0.631578947368421
+MT,Malta,MLT,2025-S1,D3 Diversity,0.9473684210526315
+DE,Germany,DEU,2025-S1,D3 Diversity,0.10526315789473684
+AT,Austria,AUT,2025-S1,D3 Diversity,0.15789473684210525
+IT,Italy,ITA,2025-S1,D3 Diversity,0.8947368421052632
+FR,France,FRA,2025-S1,D3 Diversity,0.3157894736842105
+SI,Slovenia,SVN,2025-S1,D3 Diversity,0.3684210526315789
+ES,Spain,ESP,2025-S1,D3 Diversity,0.47368421052631576
+CY,Cyprus,CYP,2025-S1,D3 Diversity,0.7368421052631579
+GR,Greece,GRC,2025-S1,D3 Diversity,0.5263157894736842
+SK,Slovakia,SVK,2025-S1,D3 Diversity,0.05263157894736842
+PT,Portugal,PRT,2025-S1,D3 Diversity,0.5789473684210527
+FI,Finland,FIN,2022-S1,D4 Card independence,0.4
+LU,Luxembourg,LUX,2022-S1,D4 Card independence,1.0
+HR,Croatia,HRV,2022-S1,D4 Card independence,0.75
+NL,Netherlands,NLD,2022-S1,D4 Card independence,0.9
+LV,Latvia,LVA,2022-S1,D4 Card independence,0.45
+BE,Belgium,BEL,2022-S1,D4 Card independence,0.65
+EE,Estonia,EST,2022-S1,D4 Card independence,0.2
+LT,Lithuania,LTU,2022-S1,D4 Card independence,0.25
+IE,Ireland,IRL,2022-S1,D4 Card independence,0.35
+AT,Austria,AUT,2022-S1,D4 Card independence,0.85
+IT,Italy,ITA,2022-S1,D4 Card independence,0.8
+DE,Germany,DEU,2022-S1,D4 Card independence,0.95
+SI,Slovenia,SVN,2022-S1,D4 Card independence,0.7
+FR,France,FRA,2022-S1,D4 Card independence,0.55
+SK,Slovakia,SVK,2022-S1,D4 Card independence,0.5
+ES,Spain,ESP,2022-S1,D4 Card independence,0.3
+CY,Cyprus,CYP,2022-S1,D4 Card independence,0.15
+GR,Greece,GRC,2022-S1,D4 Card independence,0.1
+PT,Portugal,PRT,2022-S1,D4 Card independence,0.05
+MT,Malta,MLT,2022-S1,D4 Card independence,0.6
+FI,Finland,FIN,2022-S2,D4 Card independence,0.45
+LU,Luxembourg,LUX,2022-S2,D4 Card independence,1.0
+HR,Croatia,HRV,2022-S2,D4 Card independence,0.75
+NL,Netherlands,NLD,2022-S2,D4 Card independence,0.9
+EE,Estonia,EST,2022-S2,D4 Card independence,0.25
+IE,Ireland,IRL,2022-S2,D4 Card independence,0.6
+BE,Belgium,BEL,2022-S2,D4 Card independence,0.7
+LT,Lithuania,LTU,2022-S2,D4 Card independence,0.2
+LV,Latvia,LVA,2022-S2,D4 Card independence,0.35
+AT,Austria,AUT,2022-S2,D4 Card independence,0.8
+IT,Italy,ITA,2022-S2,D4 Card independence,0.85
+DE,Germany,DEU,2022-S2,D4 Card independence,0.95
+SI,Slovenia,SVN,2022-S2,D4 Card independence,0.65
+FR,France,FRA,2022-S2,D4 Card independence,0.55
+SK,Slovakia,SVK,2022-S2,D4 Card independence,0.4
+CY,Cyprus,CYP,2022-S2,D4 Card independence,0.15
+ES,Spain,ESP,2022-S2,D4 Card independence,0.3
+PT,Portugal,PRT,2022-S2,D4 Card independence,0.05
+GR,Greece,GRC,2022-S2,D4 Card independence,0.1
+MT,Malta,MLT,2022-S2,D4 Card independence,0.5
+FI,Finland,FIN,2023-S1,D4 Card independence,0.35
+LU,Luxembourg,LUX,2023-S1,D4 Card independence,1.0
+LV,Latvia,LVA,2023-S1,D4 Card independence,0.55
+NL,Netherlands,NLD,2023-S1,D4 Card independence,0.9
+EE,Estonia,EST,2023-S1,D4 Card independence,0.3
+HR,Croatia,HRV,2023-S1,D4 Card independence,0.6
+IE,Ireland,IRL,2023-S1,D4 Card independence,0.4
+BE,Belgium,BEL,2023-S1,D4 Card independence,0.7
+LT,Lithuania,LTU,2023-S1,D4 Card independence,0.2
+AT,Austria,AUT,2023-S1,D4 Card independence,0.85
+DE,Germany,DEU,2023-S1,D4 Card independence,0.95
+IT,Italy,ITA,2023-S1,D4 Card independence,0.75
+SI,Slovenia,SVN,2023-S1,D4 Card independence,0.65
+FR,France,FRA,2023-S1,D4 Card independence,0.5
+MT,Malta,MLT,2023-S1,D4 Card independence,0.8
+SK,Slovakia,SVK,2023-S1,D4 Card independence,0.45
+ES,Spain,ESP,2023-S1,D4 Card independence,0.25
+CY,Cyprus,CYP,2023-S1,D4 Card independence,0.15
+GR,Greece,GRC,2023-S1,D4 Card independence,0.1
+PT,Portugal,PRT,2023-S1,D4 Card independence,0.05
+LV,Latvia,LVA,2023-S2,D4 Card independence,0.55
+EE,Estonia,EST,2023-S2,D4 Card independence,0.4
+FI,Finland,FIN,2023-S2,D4 Card independence,0.35
+LU,Luxembourg,LUX,2023-S2,D4 Card independence,1.0
+NL,Netherlands,NLD,2023-S2,D4 Card independence,0.9
+IE,Ireland,IRL,2023-S2,D4 Card independence,0.45
+HR,Croatia,HRV,2023-S2,D4 Card independence,0.6
+BE,Belgium,BEL,2023-S2,D4 Card independence,0.65
+LT,Lithuania,LTU,2023-S2,D4 Card independence,0.2
+AT,Austria,AUT,2023-S2,D4 Card independence,0.8
+DE,Germany,DEU,2023-S2,D4 Card independence,0.95
+IT,Italy,ITA,2023-S2,D4 Card independence,0.85
+SI,Slovenia,SVN,2023-S2,D4 Card independence,0.7
+FR,France,FRA,2023-S2,D4 Card independence,0.5
+MT,Malta,MLT,2023-S2,D4 Card independence,0.75
+ES,Spain,ESP,2023-S2,D4 Card independence,0.25
+SK,Slovakia,SVK,2023-S2,D4 Card independence,0.3
+CY,Cyprus,CYP,2023-S2,D4 Card independence,0.15
+GR,Greece,GRC,2023-S2,D4 Card independence,0.1
+PT,Portugal,PRT,2023-S2,D4 Card independence,0.05
+LV,Latvia,LVA,2024-S1,D4 Card independence,0.6
+EE,Estonia,EST,2024-S1,D4 Card independence,0.4
+FI,Finland,FIN,2024-S1,D4 Card independence,0.35
+LU,Luxembourg,LUX,2024-S1,D4 Card independence,1.0
+NL,Netherlands,NLD,2024-S1,D4 Card independence,0.9
+HR,Croatia,HRV,2024-S1,D4 Card independence,0.65
+IE,Ireland,IRL,2024-S1,D4 Card independence,0.5
+BE,Belgium,BEL,2024-S1,D4 Card independence,0.7
+LT,Lithuania,LTU,2024-S1,D4 Card independence,0.2
+AT,Austria,AUT,2024-S1,D4 Card independence,0.8
+DE,Germany,DEU,2024-S1,D4 Card independence,0.95
+IT,Italy,ITA,2024-S1,D4 Card independence,0.75
+MT,Malta,MLT,2024-S1,D4 Card independence,0.85
+SI,Slovenia,SVN,2024-S1,D4 Card independence,0.55
+FR,France,FRA,2024-S1,D4 Card independence,0.45
+SK,Slovakia,SVK,2024-S1,D4 Card independence,0.3
+ES,Spain,ESP,2024-S1,D4 Card independence,0.25
+CY,Cyprus,CYP,2024-S1,D4 Card independence,0.15
+PT,Portugal,PRT,2024-S1,D4 Card independence,0.05
+GR,Greece,GRC,2024-S1,D4 Card independence,0.1
+LV,Latvia,LVA,2024-S2,D4 Card independence,0.6
+EE,Estonia,EST,2024-S2,D4 Card independence,0.4
+LU,Luxembourg,LUX,2024-S2,D4 Card independence,1.0
+NL,Netherlands,NLD,2024-S2,D4 Card independence,0.9
+IE,Ireland,IRL,2024-S2,D4 Card independence,0.5
+HR,Croatia,HRV,2024-S2,D4 Card independence,0.65
+BE,Belgium,BEL,2024-S2,D4 Card independence,0.7
+FI,Finland,FIN,2024-S2,D4 Card independence,0.35
+LT,Lithuania,LTU,2024-S2,D4 Card independence,0.2
+DE,Germany,DEU,2024-S2,D4 Card independence,0.95
+AT,Austria,AUT,2024-S2,D4 Card independence,0.75
+IT,Italy,ITA,2024-S2,D4 Card independence,0.8
+MT,Malta,MLT,2024-S2,D4 Card independence,0.85
+SI,Slovenia,SVN,2024-S2,D4 Card independence,0.55
+FR,France,FRA,2024-S2,D4 Card independence,0.45
+ES,Spain,ESP,2024-S2,D4 Card independence,0.25
+CY,Cyprus,CYP,2024-S2,D4 Card independence,0.1
+SK,Slovakia,SVK,2024-S2,D4 Card independence,0.3
+PT,Portugal,PRT,2024-S2,D4 Card independence,0.05
+GR,Greece,GRC,2024-S2,D4 Card independence,0.15
+LV,Latvia,LVA,2025-S1,D4 Card independence,0.6
+EE,Estonia,EST,2025-S1,D4 Card independence,0.4
+NL,Netherlands,NLD,2025-S1,D4 Card independence,0.9
+LU,Luxembourg,LUX,2025-S1,D4 Card independence,1.0
+BE,Belgium,BEL,2025-S1,D4 Card independence,0.7
+IE,Ireland,IRL,2025-S1,D4 Card independence,0.45
+HR,Croatia,HRV,2025-S1,D4 Card independence,0.65
+FI,Finland,FIN,2025-S1,D4 Card independence,0.35
+LT,Lithuania,LTU,2025-S1,D4 Card independence,0.2
+MT,Malta,MLT,2025-S1,D4 Card independence,0.85
+DE,Germany,DEU,2025-S1,D4 Card independence,0.95
+AT,Austria,AUT,2025-S1,D4 Card independence,0.75
+IT,Italy,ITA,2025-S1,D4 Card independence,0.8
+FR,France,FRA,2025-S1,D4 Card independence,0.5
+SI,Slovenia,SVN,2025-S1,D4 Card independence,0.55
+ES,Spain,ESP,2025-S1,D4 Card independence,0.25
+CY,Cyprus,CYP,2025-S1,D4 Card independence,0.1
+GR,Greece,GRC,2025-S1,D4 Card independence,0.15
+SK,Slovakia,SVK,2025-S1,D4 Card independence,0.3
+PT,Portugal,PRT,2025-S1,D4 Card independence,0.05
